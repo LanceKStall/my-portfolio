@@ -1,0 +1,54 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Platforms &amp; Projects — Your Name</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=Source+Serif+4:wght@400;600&display=swap" rel="stylesheet"><link rel="stylesheet" href="styles.css"></head><body>
+<nav><div class="wrap"><a href="index.html" >Home</a><a href="work.html" class="here">Platforms &amp; projects</a><a href="how-i-work.html" >How I work</a></div></nav>
+<main class="wrap">
+<section>
+  <h2>Enterprise platforms I've worked on</h2>
+  <!-- EDIT: one line per platform. Copy a whole line to add one, delete a line to remove one. -->
+  <ul class="chips"><li>Platform name</li><li>Platform name</li><li>Platform name</li><li>Platform name</li></ul>
+</section>
+<section>
+  <h2>Projects and results</h2>
+  <p>Swipe, or use the buttons, to move between projects.</p>
+  <div class="slides" id="slides" tabindex="0" aria-label="Project list">
+
+  <!-- TO ADD A PROJECT: copy from one "article" line to its "/article" line, paste after the last one, change the words. -->
+  <article class="project">
+    <span class="tag">B2B</span>
+    <h3>B2B project name</h3>
+    <div class="meta">Company · Your role · Year · Platform used</div>
+    <h4>The challenge</h4><p>One or two sentences on the problem.</p>
+    <h4>What I did</h4><p>One or two sentences on your actions.</p>
+    <h4>Results</h4><ul><li>Result with a number.</li><li>Second result.</li></ul>
+  </article>
+
+  <article class="project">
+    <span class="tag">D2C</span>
+    <h3>D2C project name</h3>
+    <div class="meta">Company · Your role · Year · Platform used</div>
+    <h4>The challenge</h4><p>One or two sentences on the problem.</p>
+    <h4>What I did</h4><p>One or two sentences on your actions.</p>
+    <h4>Results</h4><ul><li>Result with a number.</li><li>Second result.</li></ul>
+  </article>
+
+  </div>
+  <div class="controls">
+    <button class="btn" id="prev">Previous</button>
+    <span id="count"></span>
+    <button class="btn" id="next">Next</button>
+  </div>
+</section>
+</main>
+<footer><div class="wrap">© 2026 Your Name</div></footer>
+<script>
+// Makes the Previous/Next buttons slide the projects. No need to edit.
+const s=document.getElementById("slides"),n=s.children.length,c=document.getElementById("count");
+const w=()=>s.children[0].offsetWidth+18;
+const i=()=>Math.round(s.scrollLeft/w());
+const show=()=>{c.textContent="Project "+(i()+1)+" of "+n};
+document.getElementById("next").onclick=()=>s.scrollBy({left:w(),behavior:"smooth"});
+document.getElementById("prev").onclick=()=>s.scrollBy({left:-w(),behavior:"smooth"});
+s.addEventListener("scroll",show);show();
+</script>
+</body></html>
