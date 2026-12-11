@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>My Work | Lance Stallworth</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&family=Source+Serif+4:wght@400;600&display=swap">
+<style>
+:root{--bg:#e8ecf2;--ink:#141b34;--mut:#4a5270;--y:#ffd60a;--line:#bcc4d6;--card:#fff;--sans:"Schibsted Grotesk",system-ui,sans-serif;--serif:"Source Serif 4",Georgia,serif;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#e8ecf2}}
+*{box-sizing:border-box}
+html{height:100%;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;height:100%;background:var(--bg);color:var(--ink);font-family:var(--serif);overflow:hidden;position:relative}
+body::before{content:"";position:fixed;inset:-20px;z-index:0;background:linear-gradient(rgba(255,255,255,.45),rgba(255,255,255,.2)),url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1300 600' preserveAspectRatio='xMidYMax slice'%3E%3Cg fill='%238796b3' fill-opacity='.28'%3E%3Crect x='170' y='20' width='90' height='580'/%3E%3Crect x='300' y='160' width='70' height='440'/%3E%3Crect x='470' y='90' width='110' height='510'/%3E%3Crect x='640' y='260' width='80' height='340'/%3E%3Crect x='880' y='200' width='60' height='400'/%3E%3Crect x='1010' y='60' width='130' height='540'/%3E%3Crect x='1200' y='0' width='90' height='600'/%3E%3C/g%3E%3Crect x='925' y='0' width='10' height='300' fill='%23c98a80' fill-opacity='.35'/%3E%3C/svg%3E") center bottom/cover no-repeat;filter:blur(7px)}
+a{color:inherit;text-decoration:none}
+.page{position:relative;z-index:1;height:100%;display:flex;flex-direction:column;padding:0 clamp(16px,4vw,56px)}
+header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px 0;flex-wrap:wrap;font-family:var(--sans)}
+.left{display:flex;align-items:center;gap:10px}
+.name{background:var(--y);color:var(--ink);font-weight:800;font-size:1.15rem;padding:4px 12px;border-radius:4px;margin-right:4px}
+.ic{width:38px;height:36px;border:1.5px solid var(--ink);border-radius:6px;display:grid;place-items:center;font-weight:700;font-size:.8rem;background:transparent}
+.ic.in{background:var(--ink);color:#fff}
+.ic:hover,.ic:focus-visible{background:var(--y);color:var(--ink);border-color:var(--ink);outline:none}
+nav{display:flex;gap:6px;flex-wrap:wrap}
+nav a{padding:8px 14px;border-radius:6px;color:var(--mut);font-weight:500}
+nav a:hover,nav a:focus-visible{color:var(--ink);outline:none}
+nav a.on{color:var(--ink);background:var(--y);font-weight:700}
+main{flex:1;display:flex;flex-direction:column;min-height:0;padding-bottom:12px}
+h1,h2,h3{font-family:var(--sans)}
+h1{margin:8px 0 0;font-size:clamp(2rem,5vw,3.4rem);line-height:1.05;font-weight:500}
+h2{margin:6px 0 20px;font-size:clamp(1.9rem,4.5vw,3.2rem);line-height:1.1;color:var(--ink);font-weight:800}
+.use{flex:1;display:flex;gap:clamp(16px,3vw,48px);min-height:0}
+.stage{flex:1;position:relative;overflow:hidden;min-height:0;touch-action:pan-y}
+.panel{position:absolute;inset:0;overflow-y:auto;padding-right:8px;transform:translateX(100%);opacity:0;transition:transform .5s cubic-bezier(.2,.7,.2,1),opacity .5s;pointer-events:none}
+.panel.active{transform:none;opacity:1;pointer-events:auto}
+.panel.before{transform:translateX(-100%)}
+.tabs{display:flex;flex-direction:column;gap:10px;width:210px;flex-shrink:0}
+.tab{font:inherit;font-family:var(--sans);text-align:left;background:rgba(255,255,255,.7);color:var(--ink);border:1.5px solid var(--ink);border-radius:6px;padding:12px 14px;cursor:pointer;font-weight:500}
+.tab:hover{background:#fff}
+.tab:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+.tab[aria-selected="true"]{background:var(--y);color:var(--ink);font-weight:700}
+.bio{max-width:68ch;line-height:1.6;font-size:.98rem;margin:0 0 12px}
+.stats{display:flex;gap:28px;margin:18px 0;flex-wrap:wrap}
+.stats b{display:block;font-family:var(--sans);font-size:2rem;font-weight:800}
+.stats span{color:var(--mut);font-size:.9rem}
+h3{margin:22px 0 10px;font-size:1rem;color:var(--mut);font-weight:500}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{background:var(--card);border:1px solid var(--line);border-radius:4px;padding:7px 12px;font-family:var(--sans);font-size:.85rem;font-weight:500}
+.chip.adobe{border-color:var(--ink);border-left:4px solid var(--y)}
+.sub{display:flex;gap:8px;margin:6px 0 14px;flex-wrap:wrap}
+.sub .tab{padding:8px 12px;font-size:.9rem}
+.mp{display:none;max-width:68ch;line-height:1.6;color:var(--mut)}
+.mp.on{display:block}
+.cta{display:flex;justify-content:center;padding:6px 0 0}
+.scroll{font-family:var(--sans);font-weight:700;background:var(--ink);color:#fff;border:1.5px solid var(--ink);border-radius:6px;padding:10px 22px;cursor:pointer}
+.scroll:hover,.scroll:focus-visible{background:var(--y);color:var(--ink);outline:none}
+@media (max-width:760px){body{overflow:auto}.page{height:auto;min-height:100%}.use{flex-direction:column-reverse;min-height:560px}.tabs{width:100%;flex-direction:row;flex-wrap:wrap}.stage{min-height:480px}}
+@media (prefers-reduced-motion:reduce){.panel{transition:none}}
+</style>
+</head>
+<body>
+<div class="page">
+<header>
+  <div class="left">
+    <span class="name">Lance Stallworth</span>
+    <a class="ic in" href="https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE" target="_blank" rel="noopener" aria-label="LinkedIn">iN</a>
+    <a class="ic" href="resume.pdf" target="_blank" rel="noopener" aria-label="Resume">CV</a>
+  </div>
+  <nav aria-label="Main">
+    <a href="index.html">Home</a>
+    <a href="my-work.html" class="on" aria-current="page">My Work</a>
+    <a href="tbd.html">TBD</a>
+    <a href="contact.html">Contact Me</a>
+  </nav>
+</header>
+<main>
+  <h1>Product Management</h1>
+  <h2>Use Cases</h2>
+  <div class="use">
+    <div class="stage" id="stage">
+      <section class="panel active" id="p0">
+        <p class="bio">As a Product Owner, I have had the pleasure of leading 3 separate teams of Developers and Quality Assurance Testers through 4 years of Product Development. I support as lead through agile methodology: user story creation and management, grooming, estimation, sprint and PI planning, and roadmapping for the transition from design cycle to deploy cycle.</p>
+        <div class="stats"><div><b>50+</b><span>Web and mobile deployments</span></div><div><b>100+</b><span>New product features</span></div><div><b>3</b><span>Dev and QA teams led</span></div></div>
+        <p class="bio">This work spans B2B, Direct to Consumer and E-Commerce models, using the systems below.</p>
+        <h3>Systems</h3>
+        <div class="chips">
+          <span class="chip">Salesforce Lightning</span><span class="chip">Salesforce CloudCraze</span><span class="chip">SAP</span><span class="chip">S/4HANA</span><span class="chip">Azure DevOps</span><span class="chip">FullStory</span><span class="chip">Qualtrics</span><span class="chip">Genesys</span><span class="chip">Salsify</span><span class="chip">OneTrust</span><span class="chip">GAM</span><span class="chip">AWS Waiting Room</span><span class="chip">OneXP</span><span class="chip">CDS</span>
+          <span class="chip adobe">Adobe: Magento</span><span class="chip adobe">Adobe: AEM</span><span class="chip adobe">Adobe: Commerce Cloud</span><span class="chip adobe">Adobe: AEP</span><span class="chip adobe">Adobe: AJO</span>
+        </div>
+        <h3>Platforms</h3>
+        <div class="chips">
+          <span class="chip">myCoke</span><span class="chip">+One Mobile App</span><span class="chip">myCoke Web</span><span class="chip">myCoke Mobile App</span><span class="chip">The Coca-Cola Store</span><span class="chip">CCSWB Coke Direct</span><span class="chip">Coke &amp; Go Vending App</span><span class="chip">Costa Coffee website</span><span class="chip">Coke SNAP</span>
+        </div>
+      </section>
+      <section class="panel" id="p1">
+        <h3 style="margin-top:0">Case 1: myCoke</h3>
+        <p class="bio">Add the myCoke story here: the problem, your role, the users, what shipped and the results.</p>
+      </section>
+      <section class="panel" id="p2">
+        <h3 style="margin-top:0">Mentorship</h3>
+        <div class="sub" role="tablist" aria-label="Mentorship topics">
+          <button class="tab" role="tab" aria-selected="true" data-m="0">Mentorship 1</button>
+          <button class="tab" role="tab" aria-selected="false" data-m="1">Mentorship 2</button>
+          <button class="tab" role="tab" aria-selected="false" data-m="2">Mentorship 3</button>
+        </div>
+        <p class="mp on">Describe your first mentorship opportunity.</p>
+        <p class="mp">Describe your second mentorship opportunity.</p>
+        <p class="mp">Describe your third mentorship opportunity.</p>
+      </section>
+    </div>
+    <div class="tabs" role="tablist" aria-label="Use cases">
+      <button class="tab" role="tab" aria-selected="true">General Tools</button>
+      <button class="tab" role="tab" aria-selected="false">Case 1: myCoke</button>
+      <button class="tab" role="tab" aria-selected="false">Mentorship</button>
+    </div>
+  </div>
+  <div class="cta"><a class="scroll" href="contact.html" id="more">Scroll For More</a></div>
+</main>
+</div>
+<script>
+(function(){
+  var tabs=[].slice.call(document.querySelectorAll('.tabs .tab')),
+      panels=[].slice.call(document.querySelectorAll('.panel')),
+      stage=document.getElementById('stage'),cur=0;
+  function go(n){
+    if(n<0||n>=panels.length||n===cur)return;
+    panels.forEach(function(p,i){p.classList.toggle('active',i===n);p.classList.toggle('before',i<n)});
+    tabs.forEach(function(t,i){t.setAttribute('aria-selected',i===n)});
+    cur=n;
+  }
+  panels.forEach(function(p,i){if(i>0)p.classList.remove('before')});
+  tabs.forEach(function(t,i){t.addEventListener('click',function(){go(i)})});
+  var x0=null;
+  stage.addEventListener('touchstart',function(e){x0=e.touches[0].clientX},{passive:true});
+  stage.addEventListener('touchend',function(e){
+    if(x0===null)return;var d=e.changedTouches[0].clientX-x0;x0=null;
+    if(Math.abs(d)>50)go(cur+(d<0?1:-1));
+  });
+  var m=[].slice.call(document.querySelectorAll('[data-m]')),mp=[].slice.call(document.querySelectorAll('.mp'));
+  m.forEach(function(b,i){b.addEventListener('click',function(){
+    m.forEach(function(o,j){o.setAttribute('aria-selected',i===j)});
+    mp.forEach(function(p,j){p.classList.toggle('on',i===j)});
+  })});
+})();
+</script>
+</body>
+</html>
