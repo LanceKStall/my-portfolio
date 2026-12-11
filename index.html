@@ -9,18 +9,27 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=Source+Serif+4:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
-<style>
-  .hero h1 { font-size: clamp(2rem, 6vw, 3.2rem); font-weight: 500; letter-spacing: -0.01em; }
-  .hero h1 strong { font-weight: 700; }
-  blockquote { margin: 26px 0; padding-left: 18px; border-left: 4px solid var(--accent); font-style: italic; font-size: 1.15rem; }
-  blockquote cite { display: block; margin-top: 6px; font-style: normal; font-size: .95rem; color: var(--muted); }
-  .open { background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 14px 18px; }
-  .note { color: var(--muted); font-size: 1rem; }
-</style>
 </head>
 <body>
-<main class="wrap">
-  <header class="hero">
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="#home">Lance Stallworth</a>
+    <a class="icon-btn" href="https://www.linkedin.com/in/lance-stallworth/" aria-label="LinkedIn">in</a>
+    <a class="icon-btn" href="Resume.pdf" aria-label="Resume (CV)">CV</a>
+    <nav class="menu" aria-label="Main menu">
+      <a href="#home">Home</a>
+      <a href="#work">My Work</a>
+      <span>TBD</span>
+      <a href="#contact">Contact Me</a>
+    </nav>
+  </div>
+</header>
+
+<!-- PAGE 1 -->
+<main id="home" class="page">
+<div class="wrap">
+  <section class="hero">
     <div class="text">
       <h1>Hi, I’m <strong>Lance Stallworth</strong>,<br>Information Technology Product Manager</h1>
 
@@ -43,8 +52,120 @@
       </div>
     </div>
     <img class="photo" src="photo.jpg" alt="Photo of Lance Stallworth" onerror="this.style.display='none'">
-  </header>
+  </section>
+  <div class="scroll-cta"><a class="btn primary" href="#work">Scroll For More ↓</a></div>
+</div>
 </main>
+
+<!-- PAGE 2 -->
+<section id="work" class="page">
+<div class="wrap">
+  <div class="kicker">Product Management</div>
+  <div class="usecases">
+    <h2>Use Cases</h2>
+    <div class="tabs" role="tablist" aria-label="Use cases">
+      <button class="tab active" role="tab" data-i="0">General Tools</button>
+      <button class="tab" role="tab" data-i="1">Case 1: myCoke</button>
+      <button class="tab" role="tab" data-i="2">Mentorship</button>
+    </div>
+  </div>
+
+  <div class="viewport" id="viewport" tabindex="0" aria-label="Use case content. Swipe left or right to change tabs.">
+    <div class="track" id="track">
+
+      <!-- TAB 1 -->
+      <div class="panel">
+        <h3>General Tools</h3>
+        <p>As a Product Owner, I have had the pleasure of leading 3 separate teams of developers and quality assurance testers through 4 years of product development. I supported them as lead through agile methodology: user story creation and management, grooming, estimation, sprint and PI planning, and road mapping for the transition from design cycle to deploy cycle.</p>
+        <p>This work encompasses 50+ web and mobile product deployments and 100+ new product features, while leveraging the systems below for both Business-to-Business (B2B) and Direct-to-Consumer (D2C) business and e-commerce models.</p>
+        <div class="stats"><span class="stat">3 teams led</span><span class="stat">4 years</span><span class="stat">50+ deployments</span><span class="stat">100+ features</span></div>
+
+        <h4>Systems</h4>
+        <ul class="logos">
+          <li>Salesforce Lightning</li><li>Salesforce CloudCraze</li><li>SAP</li><li>SAP S/4HANA</li>
+          <li>Azure DevOps</li><li>Fullstory Reporting</li><li>Qualtrics</li><li>Genesys</li>
+          <li>Salsify</li><li>OneTrust</li><li>Global Access Management (GAM)</li>
+          <li>AWS Waiting Room</li>
+          <li>Adobe Suite<small>Magento · AEM · Cloud Commerce · AEP · AJO</small></li>
+          <li>OneXP</li><li>Customer Data Service (CDS)</li>
+        </ul>
+
+        <h4>Platforms</h4>
+        <ul class="logos">
+          <li>myCoke</li><li>+One Mobile App</li><li>myCoke Web</li><li>myCoke Mobile App</li>
+          <li>The Coca-Cola Store</li><li>CCSWB Coke Direct</li><li>Coke &amp; Go Vending Mobile App</li>
+          <li>Costa Coffee Website</li><li>Coke SNAP<small>snap.coke.com</small></li>
+        </ul>
+      </div>
+
+      <!-- TAB 2 -->
+      <div class="panel" aria-hidden="true">
+        <h3>Case 1: myCoke</h3>
+        <h4>The challenge</h4><p>One or two sentences on the problem.</p>
+        <h4>What I did</h4><p>One or two sentences on your actions.</p>
+        <h4>Results</h4><ul><li>Result with a number.</li><li>Second result.</li></ul>
+      </div>
+
+      <!-- TAB 3 -->
+      <div class="panel" aria-hidden="true">
+        <h3>Mentorship</h3>
+        <div class="tabs subtabs" role="tablist" aria-label="Mentorship opportunities">
+          <button class="tab active" role="tab" data-s="0">Opportunity 1</button>
+          <button class="tab" role="tab" data-s="1">Opportunity 2</button>
+          <button class="tab" role="tab" data-s="2">Opportunity 3</button>
+        </div>
+        <div class="subpanel"><h4>Mentorship Opportunity 1</h4><p>Who you mentored, what you did together, and the outcome.</p></div>
+        <div class="subpanel" hidden><h4>Mentorship Opportunity 2</h4><p>Who you mentored, what you did together, and the outcome.</p></div>
+        <div class="subpanel" hidden><h4>Mentorship Opportunity 3</h4><p>Who you mentored, what you did together, and the outcome.</p></div>
+      </div>
+
+    </div>
+  </div>
+  <p class="hint">Tip: on a phone, swipe left or right to move between tabs.</p>
+</div>
+</section>
+
+<!-- LAST PAGE (placeholder) -->
+<section id="contact" class="page">
+<div class="wrap">
+  <div class="usecases"><h2>Contact Me</h2></div>
+  <div class="panel">
+    <p>Let’s connect. This page will be built next.</p>
+    <div class="btns">
+      <a class="btn primary" href="https://www.linkedin.com/in/lance-stallworth/">LinkedIn</a>
+      <a class="btn" href="Resume.pdf">Resume</a>
+    </div>
+  </div>
+</div>
+</section>
+
 <footer><div class="wrap">© 2026 Lance Stallworth</div></footer>
+
+<script>
+// Tabs: slide left/right. No need to edit.
+const tabs=[...document.querySelectorAll('.usecases .tab')],
+      track=document.getElementById('track'),
+      panels=[...track.children],
+      vp=document.getElementById('viewport');
+let cur=0;
+function go(i){
+  cur=Math.max(0,Math.min(panels.length-1,i));
+  track.style.transform='translateX('+(-100*cur)+'%)';
+  tabs.forEach((t,k)=>t.classList.toggle('active',k===cur));
+  panels.forEach((p,k)=>p.setAttribute('aria-hidden',k!==cur));
+}
+tabs.forEach((t,k)=>t.onclick=()=>go(k));
+// Swipe
+let x0=0,y0=0;
+vp.addEventListener('touchstart',e=>{x0=e.touches[0].clientX;y0=e.touches[0].clientY},{passive:true});
+vp.addEventListener('touchend',e=>{
+  const dx=e.changedTouches[0].clientX-x0,dy=e.changedTouches[0].clientY-y0;
+  if(Math.abs(dx)>60&&Math.abs(dx)>Math.abs(dy)) go(dx<0?cur+1:cur-1);
+});
+vp.addEventListener('keydown',e=>{if(e.key==='ArrowRight')go(cur+1);if(e.key==='ArrowLeft')go(cur-1)});
+// Mentorship sub-tabs
+const st=[...document.querySelectorAll('.subtabs .tab')],sp=[...document.querySelectorAll('.subpanel')];
+st.forEach((t,k)=>t.onclick=()=>{st.forEach((b,j)=>b.classList.toggle('active',j===k));sp.forEach((p,j)=>p.hidden=j!==k)});
+</script>
 </body>
 </html>
